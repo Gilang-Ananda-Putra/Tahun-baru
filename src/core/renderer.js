@@ -9,6 +9,7 @@ export class SharedRenderer {
     this.renderer = null;
     this.composer = null;
     this.bloomPass = null;
+    this.renderPass = null;
     this.scene = null;
     this.camera = null;
     this.profile = null;
@@ -66,11 +67,13 @@ export class SharedRenderer {
     this.bloomPass?.dispose?.();
     this.composer = null;
     this.bloomPass = null;
+    this.renderPass = null;
 
     if (!this.profile?.bloom || !this.scene || !this.camera) return;
 
     const composer = new EffectComposer(this.renderer);
-    composer.addPass(new RenderPass(this.scene, this.camera));
+    this.renderPass = new RenderPass(this.scene, this.camera);
+    composer.addPass(this.renderPass);
     const bloom = new UnrealBloomPass(
       new THREE.Vector2(this.width, this.height),
       this.profile.bloom.strength,
@@ -93,6 +96,12 @@ export class SharedRenderer {
 
   render(scene = this.scene, camera = this.camera) {
     if (!this.renderer || !scene || !camera) return;
+    this.scene = scene;
+    this.camera = camera;
+    if (this.renderPass) {
+      this.renderPass.scene = scene;
+      this.renderPass.camera = camera;
+    }
     if (this.composer) this.composer.render();
     else this.renderer.render(scene, camera);
   }
@@ -109,6 +118,7 @@ export class SharedRenderer {
     this.renderer?.domElement.remove();
     this.composer = null;
     this.bloomPass = null;
+    this.renderPass = null;
     this.renderer = null;
   }
 }

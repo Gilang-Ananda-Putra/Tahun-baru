@@ -89,7 +89,7 @@ export class Application {
 
     this.cameraManager.update(delta);
     this.sceneManager.update(this.elapsed, delta);
-    this.renderer.render(this.awakening.scene, this.cameraManager.camera);
+    this.renderer.render(this.sceneManager.activeScene?.scene, this.cameraManager.camera);
     this.adaptiveQuality.record(delta * 1000, timestamp);
   };
 
@@ -108,10 +108,11 @@ export class Application {
   #handleVisibility() {
     if (document.hidden) {
       this.stop();
+      this.clock.stop();
       this.timelineManager?.pause();
       return;
     }
-    this.clock.update();
+    this.clock.start();
     this.timelineManager?.resume();
     this.start();
   }
