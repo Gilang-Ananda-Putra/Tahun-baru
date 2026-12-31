@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b16" />
+    <meta name="description" content="A New Chapter. Leave the Past. Embrace the Present. Create the Future. Welcome 2027." />
+    <meta property="og:title" content="A New Chapter — Welcome 2027" />
+    <meta property="og:description" content="An immersive, cinematic journey into a new year." />
+    <title>A New Chapter — Welcome 2027</title>
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <div id="scene-root" class="scene-root" aria-hidden="true"></div>
+      <div class="scene-vignette" aria-hidden="true"></div>
+      <div class="scene-grain" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="A New Chapter home">
+          <span class="wordmark-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="wordmark-copy"><strong>A NEW CHAPTER</strong><small>AN IMMERSIVE EXPERIENCE</small></span>
+        </a>
+
+        <div class="local-clock" aria-live="off" aria-label="Your local time">
+          <span class="clock-label"><i class="status-dot" aria-hidden="true"></i> YOUR LOCAL TIME</span>
+          <time id="clock-time" class="clock-time">00:00:00</time>
+          <span id="clock-date" class="clock-date">Loading local date…</span>
+          <span id="clock-zone" class="clock-zone">DETECTING TIME ZONE</span>
+        </div>
+      </header>
+
+      <main id="home" class="hero-content">
+        <div class="hero-kicker" data-reveal="kicker">
+          <span class="kicker-line"></span>
+          <span>THE AWAKENING</span>
+          <span class="kicker-index">NO. 01 / 07</span>
+        </div>
+
+        <h1 class="hero-title" data-reveal="title">
+          <span class="title-overline">A MOMENT BECOMES</span>
+          <span class="title-main">WELCOME <em>2027</em></span>
+        </h1>
+
+        <p class="hero-tagline" data-reveal="tagline">Leave the Past. Embrace the Present. Create the Future.</p>
+
+        <button id="begin-button" class="begin-button" type="button" data-reveal="button">
+          <span class="button-label">BEGIN THE JOURNEY</span>
+          <span class="button-icon" aria-hidden="true">↗</span>
+        </button>
+
+        <div class="hero-footnote" data-reveal="footnote">
+          <span class="footnote-rule"></span>
+          <span>ONE YEAR. INFINITE POSSIBILITIES.</span>
+        </div>
+      </main>
+
+      <footer class="bottombar">
+        <div class="experience-status"><span class="status-pulse"></span> INTERACTIVE 3D EXPERIENCE</div>
+        <div class="scroll-cue"><span>MOVE TO EXPLORE</span><span class="scroll-line"></span></div>
+        <div class="edition-mark">EST. MMXXVII <span>·</span> VOL. 01</div>
+      </footer>
+
+      <div id="webgl-fallback" class="webgl-fallback" role="status" hidden>
+        <span class="fallback-kicker">A NEW CHAPTER / 2027</span>
+        <p>Your browser could not start the 3D experience. The opening message is still available in this simplified view.</p>
+      </div>
+
+      <noscript>
+        <div class="noscript-message">This experience requires JavaScript to render its interactive 3D environment.</div>
+      </noscript>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

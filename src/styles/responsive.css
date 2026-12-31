@@ -1,0 +1,196 @@
+@media (min-width: 1500px) {
+  .hero-content {
+    transform: translate(-50%, 1%);
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    padding: 23px 24px;
+  }
+
+  .wordmark-mark {
+    width: 27px;
+    height: 27px;
+  }
+
+  .wordmark-mark::before,
+  .wordmark-mark::after {
+    height: 20px;
+  }
+
+  .wordmark-copy strong {
+    font-size: 8px;
+  }
+
+  .wordmark-copy small {
+    font-size: 7px;
+  }
+
+  .local-clock {
+    min-width: 140px;
+  }
+
+  .clock-label {
+    font-size: 7px;
+  }
+
+  .clock-time {
+    font-size: 22px;
+  }
+
+  .clock-date {
+    font-size: 8px;
+  }
+
+  .clock-zone {
+    font-size: 7px;
+  }
+
+  .hero-content {
+    top: 52%;
+    width: calc(100% - 34px);
+    transform: translate(-50%, 0);
+  }
+
+  .hero-kicker {
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 8px;
+    letter-spacing: 0.2em;
+  }
+
+  .kicker-line {
+    width: 17px;
+  }
+
+  .kicker-index {
+    margin-left: 3px;
+    font-size: 7px;
+  }
+
+  .title-overline {
+    font-size: 8px;
+    letter-spacing: 0.34em;
+  }
+
+  .title-main {
+    font-size: clamp(36px, 8.5vw, 62px);
+  }
+
+  .hero-tagline {
+    max-width: 310px;
+    margin: 12px 0 22px;
+    font-size: 10px;
+  }
+
+  .begin-button {
+    min-width: 202px;
+    padding: 13px 15px 13px 18px;
+  }
+
+  .hero-footnote {
+    margin-top: 18px;
+    font-size: 7px;
+  }
+
+  .bottombar {
+    grid-template-columns: 1fr auto;
+    padding: 0 24px 22px;
+    font-size: 7px;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar {
+    align-items: flex-start;
+    padding: 20px 18px;
+  }
+
+  .wordmark {
+    gap: 9px;
+  }
+
+  .wordmark-copy small {
+    letter-spacing: 0.1em;
+  }
+
+  .local-clock {
+    min-width: 125px;
+  }
+
+  .clock-time {
+    font-size: 20px;
+  }
+
+  .clock-label {
+    letter-spacing: 0.1em;
+  }
+
+  .hero-content {
+    top: 50%;
+  }
+
+  .title-main {
+    font-size: clamp(32px, 8.3vw, 39px);
+    letter-spacing: -0.06em;
+  }
+
+  .title-overline {
+    letter-spacing: 0.26em;
+  }
+
+  .hero-tagline {
+    max-width: 280px;
+    font-size: 9px;
+  }
+
+  .bottombar {
+    padding-right: 18px;
+    padding-left: 18px;
+    font-size: 6px;
+  }
+}
+
+@media (max-height: 690px) and (min-width: 761px) {
+  .hero-content {
+    top: 51%;
+    transform: translate(-50%, -2%);
+  }
+
+  .hero-kicker {
+    margin-bottom: 12px;
+  }
+
+  .hero-tagline {
+    margin-top: 10px;
+    margin-bottom: 17px;
+  }
+
+  .hero-footnote {
+    margin-top: 14px;
+  }
+
+  .topbar {
+    padding-top: 25px;
+  }
+
+  .bottombar {
+    padding-bottom: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

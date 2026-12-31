@@ -1,0 +1,15 @@
+:root {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-ui: "Inter", Arial, sans-serif;
+  --font-tech: "JetBrains Mono", monospace;
+  --font-heading: "Space Grotesk", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-ui);
+}
+
+::selection {
+  background: rgba(217, 173, 98, 0.32);
+  color: #fff8ed;
+}
